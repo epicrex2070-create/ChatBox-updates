@@ -1,3 +1,6 @@
+UPDATE 2.2.1
+            >Minor bug fixs
+
 UPDATE 2.2.0
             >Changed publishing website.
             >New ChatBox: https://epicrex2070-create.github.io/ChatBox/

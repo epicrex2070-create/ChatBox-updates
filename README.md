@@ -1,3 +1,9 @@
+UPDATE 2.3.0
+            >Added public rooms.
+            >Updated kicking system.
+            >Made adding friends easier.
+            
+
 UPDATE 2.2.1
             >Minor bug fixs
 

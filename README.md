@@ -1,3 +1,6 @@
+UPDATE 2.3.1
+            >Minor bug fixes
+
 UPDATE 2.3.0
             >Added public rooms.
             >Updated kicking system.

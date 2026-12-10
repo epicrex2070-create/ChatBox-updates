@@ -1,2 +1,8 @@
+UPDATE 2.2.0
+            >Changed publishing website.
+            >New ChatBox: https://epicrex2070-create.github.io/ChatBox/
+            >Added voice chat. (18+ accounts only)
+            >Updates to the Canva version will slow and possibly stop.
+
 UPDATE 2.1.0
             >Added custom themes 

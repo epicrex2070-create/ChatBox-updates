@@ -2,7 +2,7 @@ UPDATE 2.3.1
             >Minor bug fixes
 
 UPDATE 2.3.0
-            >Added public rooms.
+            >Added public rooms. (18+ only)
             >Updated kicking system.
             >Made adding friends easier.
             

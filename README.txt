@@ -1,3 +1,6 @@
+UPDATE 2.5.0
+            >Added legal information in the official GitHub repository 
+
 UPDATE 2.4.0
             >VC for 13-17 ACCs.
             >Completely custom color themes with RGB color editor.

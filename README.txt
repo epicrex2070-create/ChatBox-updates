@@ -1,3 +1,7 @@
+UPDATE 2.4.0
+            >VC for 13-17 ACCs.
+            >Completely custom color themes with RGB color editor.
+
 INPORTANT INFORMATION!
                      >If you use passwordless email sign-in, you will have to re-create your account or find other ways 
                       of signing in. Firebase is discontinuing passwordless sign-in, and I have no other way of keeping it.

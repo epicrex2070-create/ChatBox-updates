@@ -1,4 +1,34 @@
-# ChatBox 3.0.0
+# 📢 ChatBox 3.1.0: ring, ring, and install!
+
+## 📲 Install ChatBox
+ChatBox installs straight from your browser, so there's nothing to get from an app store.
+
+- **iPhone and iPad:** in Safari, tap **Share**, then **Add to Home Screen**.
+- **Android:** in Chrome, tap **⋮**, then **Add to Home screen** or **Install app**.
+- **Windows:** in Chrome or Edge, install it from the address bar or browser menu.
+- **Mac:** in Safari, choose **File**, then **Add to Dock**. Chrome and Edge can install it too.
+- **Chromebook and Linux:** in Chrome, install it from the address bar or browser menu.
+
+## 📞 Ringing invites
+- Invites now pop up full screen with **Join** and **Decline** buttons, like an incoming call.
+- You'll hear a ring, and some phones will vibrate.
+
+## 🔔 Notifications
+- Sign in and press **Turn on notifications** to get alerts for invites and friend requests.
+- On iPhone and iPad, install ChatBox first.
+- ChatBox needs an internet connection. It can't ring you when it's fully closed, and alerts may be delayed in the background.
+
+## 📱 Better on phones
+- The sign-in screen now shows first, and chat fills the screen.
+- A new **Friends** button takes you straight to your friends list.
+- Small buttons are easier to tap.
+
+## 💬 New logo
+- A new chat bubble logo appears on the home page, browser tab and Home Screen.
+
+Stay safe: only accept invites and friend requests from people you know, and tell a trusted adult if something feels wrong.
+
+ChatBox 3.0.0
 
 ## New look
 - A cleaner chat-app layout with a flat sidebar, rounded buttons and inputs, round avatars and new message bubbles.

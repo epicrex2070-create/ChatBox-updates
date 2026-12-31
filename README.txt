@@ -1,3 +1,38 @@
+
+# ChatBox — Update 4.0.0
+
+## Moderation System
+- Added user-reporting functionality.
+- Reports are visible only to the owner.
+- Added owner-controlled user banning.
+- Added permanent banned-email records.
+- Banned emails cannot be used to create another account.
+
+## QR Code Improvements
+- Fixed the QR code display issue.
+- Added a button to show and hide generated QR codes.
+- Added the ability to download QR codes as PNG files.
+
+## Background Improvements
+- Fixed the issue where uploaded background pictures would not appear.
+- Improved background image loading and display.
+- Added support for switching between Screen Fill and Moving Tiles.
+- Added saved background-style preferences.
+
+## Service Worker
+- Updated notification-click handling.
+- Notifications now focus an existing ChatBox window when possible.
+- Opens ChatBox if no existing window is available.
+
+## Security and Compatibility
+- Updated moderation-related security requirements.
+- QR-code functionality retained.
+- Existing background functionality retained.
+
+**Release:** 4.0.0  
+**Release type:** Major feature and security update
+
+
 🎨 ChatBox 3.2.0: scan it, style it!
 
 📷 QR friend codes[bugs found]

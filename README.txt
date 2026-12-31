@@ -1,6 +1,6 @@
 🎨 ChatBox 3.2.0: scan it, style it!
 
-📷 QR friend codes
+📷 QR friend codes[bugs found]
 Make my friend code now shows a QR code too.
 Friends can scan it with their phone camera, sign in and press Send friend request.
 You still choose whether to accept, and each code works for 2 hours.

@@ -1,3 +1,26 @@
+🎨 ChatBox 3.2.0: scan it, style it!
+
+📷 QR friend codes
+Make my friend code now shows a QR code too.
+Friends can scan it with their phone camera, sign in and press Send friend request.
+You still choose whether to accept, and each code works for 2 hours.
+On iPhone, a scan usually opens Safari. You can type the code into the installed app instead.
+
+🖼️ Picture backgrounds [Bugs were found. we are working to fix them.]
+Set a PNG, JPEG or GIF (up to 8 MB) as your background. GIFs stay animated.
+Small pictures repeat to fill the screen.
+Your picture stays on your device, and other people can't see it.[bug]
+Press Remove picture to switch it off.[never appears for some reason?]
+
+📱 Matching phone bars
+The areas behind the time, battery and bottom bar now follow your colour theme. Some phones and browsers may choose their own colours.
+
+🎨 Clearer colour names
+Main colour is now Buttons and headings.
+Background is now Phone bars and tint.
+Panels is now Background.
+Stay safe: only share your friend code or QR code with people you know in real life, and don't post screenshots of it.
+
 # 📢 ChatBox 3.1.0: ring, ring, and install!
 
 ## 📲 Install ChatBox

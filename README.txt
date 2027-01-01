@@ -1,3 +1,19 @@
+4.1.0 # 📢 ChatBox Update
+
+We've added new ways to customize your ChatBox experience!
+
+### 🎨 New Background Options
+- **Screen Fill:** Display your background image across the screen.
+- **Moving Tiles:** Give your background a continuously moving tiled effect.
+- **Smooth Scroll:** Add a smooth, continuous scrolling animation to your background.
+
+### ✨ Improvements
+- Background settings are available to everyone.
+- Background preferences are saved in your browser.
+- Improved background positioning and animation.
+- Added support for reduced-motion accessibility settings.
+
+Thanks for using ChatBox! More improvements are on the way.
 
 # ChatBox — Update 4.0.0
 
